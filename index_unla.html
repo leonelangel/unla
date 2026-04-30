@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>UNLA - Sitios relevantes</title>
+<!-- 
+ref: https://ar-js-org.github.io/AR.js-Docs/location-based/ 
+-->
+<!-- CAMBIAR POR LA VERSIÓN DESEADA O MÁS RECIENTE DE AFRAME -->
+<script src="https://aframe.io/releases/1.6.0/aframe.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/c-frame/aframe-extras@7.7.0/dist/aframe-extras.min.js"></script>
+<!-- CAMBIAR POR LA VERSIÓN DESEADA O MÁS RECIENTE DE THREEJS Y AFRAME-AR -->
+<script 
+    type='text/javascript' 
+    src='https://raw.githack.com/AR-js-org/AR.js/3.4.7/three.js/build/ar-threex-location-only.js'>
+</script>
+<script 
+    type='text/javascript' 
+    src='https://raw.githack.com/AR-js-org/AR.js/3.4.7/aframe/build/aframe-ar.js'>
+</script>
+<!-- PARA HACER QUE EL TEXTO SIEMPRE "VEA" HACIA LA CAMARA -->
+<script 
+    src="https://unpkg.com/aframe-look-at-component@1.0.0/dist/aframe-look-at-component.min.js">
+</script>
+</head>
+<body>
+<a-scene 
+    vr-mode-ui="enabled: false" 
+    arjs="sourceType: webcam; videoTexture: true; debugUIEnabled: false;" 
+    renderer="antialias: true; alpha: true">
+    <!-- CARGAR EL MODELO DEL MARCADOR Y ASIGNARLE UN NOMBRE (ID) -->
+    <a-assets>
+        <a-asset-item id="marker_drop" src="marker_anim.glb"></a-asset-item>
+    </a-assets>
+    <a-camera gps-new-camera='gpsMinDistance: 5'></a-camera>
+    <!-- GENERAR OBJETOS Y TEXTOS EN LAS POSICIONES INDICADAS -->
+     
+    <!-- EDIFICIO A -->
+    <a-entity 
+        gltf-model='#marker_drop'
+        animation-mixer
+        gps-new-entity-place="latitude: 19.697970; longitude: -101.236091" 
+        scale="20 20 20" 
+        position="0 0 0"
+        look-at="[gps-new-camera]">
+        <a-entity 
+            text="value: Edif A; align: center; side: double; width: 15;" 
+            position="0 1.5 0"
+            look-at="[gps-new-camera]">
+        </a-entity>
+    </a-entity>
+    <!-- EDIFICIO B -->
+    <a-entity 
+        gltf-model='#marker_drop'
+        animation-mixer
+        gps-new-entity-place="latitude: 19.697162; longitude: -101.235211" 
+        scale="20 20 20"
+        look-at="[gps-new-camera]">
+        <a-entity 
+            text="value: Edif B; align: center; side: double; width: 15;" 
+            position="0 1.5 0"
+            look-at="[gps-new-camera]">
+        </a-entity>
+    </a-entity>
+    <!-- EDIFICIO D -->
+    <a-entity 
+        gltf-model='#marker_drop'
+        animation-mixer
+        gps-new-entity-place="latitude: 19.696692; longitude: -101.235109" 
+        scale="20 20 20"
+        look-at="[gps-new-camera]">
+        <a-entity 
+            text="value: Edif D; align: center; side: double; width: 15;" 
+            position="0 1.5 0"
+            look-at="[gps-new-camera]">
+        </a-entity>
+    </a-entity>
+    <!-- EDIFICIO F -->
+    <a-entity 
+        gltf-model='#marker_drop'
+        animation-mixer
+        gps-new-entity-place="latitude: 19.698500; longitude: -101.235731" 
+        scale="20 20 20"
+        look-at="[gps-new-camera]">
+        <a-entity 
+            text="value: Edif F; align: center; side: double; width: 15;" 
+            position="0 1.5 0"
+            look-at="[gps-new-camera]">
+        </a-entity>
+    </a-entity>
+    <!-- EDIFICIO C -->
+    <a-entity 
+        gltf-model='#marker_drop'
+        animation-mixer
+        gps-new-entity-place="latitude: 19.698907; longitude: -101.236354" 
+        scale="20 20 20"
+        look-at="[gps-new-camera]">
+        <a-entity 
+            text="value: Edif C; align: center; side: double; width: 15;" 
+            position="0 1.5 0"
+            look-at="[gps-new-camera]">
+        </a-entity>
+    </a-entity>
+    <!-- LAGO -->
+    <a-entity 
+        gltf-model='#marker_drop'
+        animation-mixer
+        gps-new-entity-place="latitude: 19.696126; longitude: -101.232553" 
+        scale="20 20 20"
+        look-at="[gps-new-camera]">
+        <a-entity 
+            text="value: Lago; align: center; side: double; width: 15;" 
+            position="0 1.5 0"
+            look-at="[gps-new-camera]">
+        </a-entity>
+    </a-entity>
+    <!-- CANCHAS FUTBOL -->
+    <a-entity 
+        gltf-model='#marker_drop'
+        animation-mixer
+        gps-new-entity-place="latitude: 19.694742; longitude: -101.233471" 
+        scale="20 20 20"
+        look-at="[gps-new-camera]">
+        <a-entity 
+            text="value: Canchas Futbol; align: center; side: double; width: 15;" 
+            position="0 1.5 0"
+            look-at="[gps-new-camera]">
+        </a-entity>
+    </a-entity>
+    <!-- MANANTIAL -->
+    <a-entity 
+        gltf-model='#marker_drop'
+        animation-mixer
+        gps-new-entity-place="latitude: 19.693353; longitude: -101.235552" 
+        scale="20 20 20"
+        look-at="[gps-new-camera]">
+        <a-entity 
+            text="value: Manantial; align: center; side: double; width: 15;" 
+            position="0 1.5 0"
+            look-at="[gps-new-camera]">
+        </a-entity>
+    </a-entity>
+    <!-- FUTBOL RAPIDO -->
+    <a-entity 
+        gltf-model='#marker_drop'
+        animation-mixer
+        gps-new-entity-place="latitude: 19.695676; longitude: -101.235547" 
+        scale="20 20 20"
+        look-at="[gps-new-camera]">
+        <a-entity 
+            text="value: Futbol rapido; align: center; side: double; width: 15;" 
+            position="0 1.5 0"
+            look-at="[gps-new-camera]">
+        </a-entity>
+    </a-entity>
+</a-scene>
+</body>
+</html>
